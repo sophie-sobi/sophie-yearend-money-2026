@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="2026년 귀속 한국 연말정산과 12월에 확인할 돈 체크리스트"><title>🐰 소피의 2026 연말 돈 체크리스트</title>
+<style>
+:root{color-scheme:light;--ink:#28291e;--muted:#51543c;--line:#e9edbb;--accent:#495100;--soft:#fbffbf;--paper:#fdffdf;--bg:#fefff7}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.65 system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}main,footer{max-width:990px;margin:auto;padding:24px}header{padding:clamp(24px,6vw,64px);background:#fff;color:var(--ink);border:2px solid #EFFF00;border-radius:28px}header p{color:var(--muted)}h1{font-size:clamp(2rem,6vw,3.5rem);line-height:1.16;margin:.3em 0}h2{line-height:1.25}h3{margin:.5rem 0}a{color:var(--accent);text-underline-offset:4px}nav,.actions,.scenarios{display:flex;flex-wrap:wrap;gap:.65rem}nav{margin-top:1.5rem}nav a,.actions a{display:inline-block;padding:.5rem .8rem;border-radius:10px;background:var(--soft);color:var(--accent);border:1px solid var(--line);font-weight:700}nav a{background:var(--soft);border:1px solid #929d32}nav a:hover{background:#EFFF00}section{margin-top:2rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1rem}.card,.feature{border:1px solid var(--line);border-radius:20px;background:var(--bg);padding:clamp(16px,4vw,26px)}.tag{color:var(--accent);font-weight:750;font-size:.9rem}.feature{background:var(--paper);border-color:var(--line)}.scenarios>*{flex:1 1 155px;background:var(--paper);border-radius:12px;padding:12px}.scenarios strong{display:block}.muted,footer{color:var(--muted)}summary,label{cursor:pointer}label{display:flex;gap:.55rem;align-items:center;min-height:44px;font-weight:700}input{width:1.2rem;height:1.2rem;accent-color:var(--accent)}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}[id]{scroll-margin-top:16px}
+.intro{background:var(--soft);border-color:var(--line)}.note{margin:1rem 0;padding:1rem;border-left:4px solid var(--accent);background:var(--soft);border-radius:8px}.terms dt{font-weight:800;margin-top:.8rem}.terms dd{margin-left:0}.card li+li{margin-top:.5rem}
+.tax-flow{list-style:none;margin:1rem 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.15rem}
+.tax-flow li{position:relative;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:12px}
+.tax-flow li+li::before{content:"";position:absolute;left:-.9rem;top:50%;width:.45rem;height:.45rem;border:solid var(--accent);border-width:2px 2px 0 0;transform:translateY(-50%) rotate(45deg)}
+.tax-flow strong,.tax-flow span,.tax-flow small,.tax-math strong,.tax-math small{display:block}
+.tax-flow span,.tax-math small{font-size:.9rem}.tax-flow small{color:var(--muted);font-size:.875rem}
+.tax-example{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:1rem}
+.tax-example h3{margin:0 0 .5rem}.tax-example p{margin:.5rem 0 0;color:var(--muted)}
+.tax-math{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1fr);gap:.3rem;align-items:center;text-align:center;max-width:560px}
+.tax-math strong{font-size:clamp(1rem,3.5vw,1.4rem)}.tax-result{background:var(--soft);border-radius:8px;padding:.4rem 0}
+@media(max-width:680px){.tax-flow{grid-template-columns:1fr}.tax-flow li+li::before{left:1.25rem;top:-.87rem;transform:rotate(135deg)}}
+.walk-shot{margin:1rem 0}.walk-shot>div{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:8px;overflow:hidden}.walk-shot img{display:block;width:100%;height:auto}.walk-shot i{position:absolute;inset:var(--y) auto auto var(--x);width:var(--w);height:var(--h);border:3px solid var(--accent);box-shadow:0 0 0 4px var(--soft),0 0 0 6px var(--accent);border-radius:4px;pointer-events:none}.walk-shot figcaption{font-size:.9rem;margin-top:.4rem}.walk-example{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:1rem;margin:1rem 0}.walk-example p:first-child{margin-top:0}.walk-example dt{font-weight:700}.walk-example dd{margin:0 0 .6rem}.receipt-key{background:var(--soft);border-radius:8px;padding:.6rem .75rem}
+.donation-compare{width:100%;border-collapse:collapse;text-align:left}
+.donation-compare caption{text-align:left;font-weight:800;margin-bottom:.65rem}
+.donation-compare caption small{display:block;font-weight:400;color:var(--muted);font-size:.875rem}
+.donation-compare th,.donation-compare td{padding:.55rem .3rem;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.donation-compare thead th{font-size:.875rem}
+.donation-compare th:not(:first-child),.donation-compare td{text-align:center;width:21%}
+.donation-compare tbody small{display:block;color:var(--muted);font-size:.875rem;font-weight:400}
+.donation-compare .compare-result{background:var(--soft);color:var(--ink)}
+.donation-compare .compare-result strong{font-size:1.15rem}
+@media(max-width:460px){.donation-compare th,.donation-compare td{padding:.44rem .2rem;font-size:.875rem}}
+.donation-compare+p{margin-bottom:0;color:var(--muted);font-size:.875rem}
+
+.tax-flow li{margin:0}
+.tax-diagram{display:grid;justify-items:center;margin:.65rem 0 .4rem;text-align:center}
+.tax-diagram>div{display:flex;justify-content:center;align-items:center;gap:.25rem;flex-wrap:wrap;min-height:3rem}
+.tax-diagram span{display:inline-grid;place-items:center;min-height:2.45rem;padding:.25rem .48rem;border:1px solid var(--line);border-radius:99px;background:var(--bg);font-weight:700;font-size:.875rem}
+.tax-diagram b{color:var(--accent);font-size:1.1rem}.tax-diagram p{margin:.28rem 0;color:var(--accent);font-size:.875rem;font-weight:750}
+.tax-diagram-final span{background:var(--soft);border-color:var(--accent)}
+.preview-step-title{font-size:1rem;margin:1.25rem 0 .5rem}.preview-steps{padding-left:1.4rem}.preview-steps li+li{margin-top:.75rem}.spending-guide{grid-column:1/-1}.spending-guide h4{margin:.6rem 0}.spending-guide ol{padding-left:1.35rem}.rate-table{width:100%;border-collapse:collapse;text-align:left;margin:.75rem 0}.rate-table caption{text-align:left;font-weight:750;margin-bottom:.35rem}.rate-table th,.rate-table td{padding:.4rem .55rem;border-bottom:1px solid var(--line)}.rate-table thead,.rate-table td{background:var(--paper)}.rate-table td{font-weight:750;width:5em}.rate-table tbody th{font-weight:500}.rate-table small{display:block;color:var(--muted);font-size:.875rem}.case-letter{display:grid;place-items:center;width:1.65rem;height:1.65rem;margin:0 auto .25rem;border:1px solid var(--accent);border-radius:50%;background:var(--soft);color:var(--accent);font-weight:800}.preview-guide-box{border:1px solid #939e30;border-left-width:4px;border-radius:12px;background:var(--paper)}.preview-guide-box .actions:last-child{margin-bottom:0}.overview-table{width:100%;border-collapse:collapse;text-align:left;font-size:.95rem}.overview-table th,.overview-table td{padding:.6rem .45rem;border-bottom:1px solid var(--line);vertical-align:top}.overview-table thead{background:var(--paper)}.overview-table th:first-child{width:26%}.overview-number{font-weight:800}.overview-table a{display:inline-block}@media(max-width:460px){.overview-table th,.overview-table td{padding:.5rem .25rem;font-size:.875rem}}.overview-table-wrap{overflow-x:auto}.overview-table{min-width:610px}.overview-deadline{font-weight:650}.overview-deadline small{display:block;color:var(--muted);font-size:.875rem;font-weight:400}.overview-deadline-note{color:var(--muted);font-size:.9rem}</style></head><body><main><header><div>🐰 소피의 2026 연말 돈 체크리스트</div><h1>12월 지나기 전에<br>내가 챙길 돈 7가지 <span aria-hidden="true">💸</span></h1><p>2026년 귀속 한국 연말정산 기준 · 2026.12.08</p><nav aria-label="바로 이동"><a href="#basics">연말정산 기본</a><a href="#overview">7가지 한눈에 보기</a><a href="#donation">고향사랑기부금</a><a href="#december">올해 절세 혜택</a><a href="#proof">증빙 챙기기</a></nav></header>
+<section class="card intro" aria-label="소피의 이야기">
+<p style="margin-top:0"><strong>안녕하세요, 한국에 사는 미국회계사 🐰 소피예요.</strong></p>
+<p>저는 지금까지 <strong>매년 연말정산에서 세금을 돌려받았어요.</strong> 올해는 12월이 가기 전에, 기부나 추가 납입을 고민할 때 어떤 숫자부터 보면 좋을지 정리해봤어요. 같은 10만 원을 기부해도 사람마다 세금이 줄어드는 금액은 다르거든요.</p>
+<p><strong>얼마까지 공제되는지, 내가 해당되는지, 언제까지 어디서 챙겨야 하는지</strong> 7가지를 표에 모았어요. 번호를 누르면 자세한 설명으로 이동하고, 신청·조회에 필요한 공식 링크도 항목마다 붙여뒀어요. 홈택스는 직접 화면을 캡처해 <strong>어떤 버튼을 누르고 어느 칸을 봐야 하는지</strong> 표시했어요.</p>
+</section>
+<section id="basics" class="card"><h2>연말정산 기본 개념</h2>
+<p>직장인의 연말정산은 월급에서 미리 낸 소득세와 1년 치 최종 소득세를 비교하는 과정이에요.</p>
+<ol class="tax-flow" aria-label="연말정산 세금 계산 순서">
+<li><strong>소득공제</strong>
+<div class="tax-diagram"><div><span>소득</span><b>−</b><span>소득공제</span></div><p><b>=</b> 세금 매길 금액</p></div>
+<small>예) 카드 사용액 공제</small></li>
+<li><strong>세금 계산</strong>
+<div class="tax-diagram"><div><span>세금 매길 금액</span><b>×</b><span>구간별 세율</span></div><p><b>=</b> 계산된 세금</p></div>
+</li>
+<li><strong>세액공제</strong>
+<div class="tax-diagram"><div><span>계산된 세금</span><b>−</b><span>세액공제</span></div><p><b>=</b> 공제 후 세금</p></div>
+<small>예) 월세, 고향사랑기부금</small></li>
+<li><strong>결정세액</strong>
+<div class="tax-diagram tax-diagram-final"><div><span>최종 세금</span></div><p>공제·감면을 반영한<br>1년 치 소득세</p></div>
+</li>
+</ol>
+<div class="tax-example">
+<h3>소득세 환급 예시</h3>
+<div class="tax-math" aria-label="미리 낸 소득세 80만 원에서 최종 소득세 50만 원을 빼면 30만 원 환급">
+<div><small>미리 낸 세금</small><strong>80만 원</strong></div><span aria-hidden="true">−</span>
+<div><small>최종 세금</small><strong>50만 원</strong></div><span aria-hidden="true">=</span>
+<div class="tax-result"><small>돌려받는 돈</small><strong>30만 원</strong></div>
+</div>
+<p>미리 낸 세금이 최종 세금보다 적으면 차액을 더 내요.</p>
+</div>
+<p class="actions"><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7870&amp;mi=40609">국세청 세액 계산 흐름 보기</a></p>
+<details><summary>프리랜서·개인사업자는 어떻게 정산하나요?</summary>
+<p>프리랜서 용역비가 사업소득이라면, 보통 다음 해 5월에 직접 종합소득세를 신고해요. 지급받을 때 3.3%를 뗐다면 미리 낸 세금으로 반영하고, 떼지 않았더라도 신고 대상 소득이면 신고해야 해요. 보험모집인 등 일부 사업소득은 요건에 따라 지급처에서 연말정산하기도 해요.</p>
+<p>이 자료의 월세·의료비·카드 공제 등은 근로소득자 요건이 있어요. 아래 홈택스 연말정산 미리보기는 근로자용이에요.</p>
+<p class="actions"><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7664&amp;mi=2304">국세청 종합소득세 신고 안내</a></p></details>
+</section>
+<section id="overview" class="card"><h2>연말 절세 7가지 한눈에 보기</h2>
+<p>번호나 혜택 이름을 누르면 자세한 설명으로 이동해요. 표의 금액은 항목별 공제 한도나 적용 기준이에요.</p>
+<div class="overview-table-wrap" role="region" aria-label="연말 절세 7가지 요약표" tabindex="0"><table class="overview-table"><thead><tr><th scope="col">혜택</th><th scope="col">누구에게 해당?</th><th scope="col">공제 금액·기준</th><th scope="col">올해분은 언제까지?</th></tr></thead><tbody><tr><th scope="row"><a href="#donation"><span class="overview-number">1.</span> 고향사랑기부금</a></th><td>주소지 관할 밖 지자체에 기부한 개인</td><td>10만 원 기부 시 세액공제 최대 10만 원, 답례품 별도</td><td class="overview-deadline">12월 31일 밤 11시 30분 전 결제 완료<small>고향사랑e음 기준</small></td></tr><tr><th scope="row"><a href="#pension"><span class="overview-number">2.</span> 연금저축·IRP</a></th><td>세액공제 대상 연금계좌에 본인이 납입한 사람</td><td>합산 납입액 최대 900만 원에 13.2% 또는 16.5%</td><td class="overview-deadline">올해 납입으로 처리<small>가입 금융사의 연말 입금 마감 확인</small></td></tr><tr><th scope="row"><a href="#marriage"><span class="overview-number">3.</span> 혼인세액공제</a></th><td>2024~2026년 혼인신고한 거주자</td><td>생애 1회, 1인 최대 50만 원</td><td class="overview-deadline">12월 31일까지 혼인신고 접수<small>방문 접수는 관서 업무시간 확인</small></td></tr><tr><th scope="row"><a href="#rent"><span class="overview-number">4.</span> 월세 세액공제</a></th><td>총급여 8,000만 원 이하 등 요건을 충족한 무주택 근로자</td><td>월세의 15% 또는 17% 세액공제</td><td class="overview-deadline">12월 31일까지 납부한 올해 월세</td></tr><tr><th scope="row"><a href="#glasses"><span class="overview-number">5.</span> 안경·렌즈 의료비</a></th><td>시력교정용 안경·렌즈를 산 근로자</td><td>1인당 연 50만 원까지 의료비 인정</td><td class="overview-deadline">12월 31일까지 구입한 시력교정용 안경·렌즈</td></tr><tr><th scope="row"><a href="#card-receipts"><span class="overview-number">6.</span> 카드·현금영수증</a></th><td>공제 대상 사용액이 총급여 25%를 넘은 근로자</td><td>사용 유형별 15~40% 소득공제</td><td class="overview-deadline">12월 31일까지 사용한 공제 대상 결제액</td></tr><tr><th scope="row"><a href="#fitness"><span class="overview-number">7.</span> 헬스장·수영장</a></th><td>총급여 7,000만 원 이하 등 요건을 충족하고 등록 시설을 이용한 근로자</td><td>공제 대상 이용료의 30% 소득공제</td><td class="overview-deadline">12월 31일까지 결제한 공제 대상 이용료</td></tr></tbody></table></div><p class="overview-deadline-note">월세 계약서나 영수증 등 증빙은 내년 정산 일정에 맞춰 제출해요. 홈택스 미리보기는 12월 18일까지 이용할 수 있어요.</p></section>
+<section class="card preview-guide-box" aria-labelledby="preview-guide-heading">
+<h2 id="preview-guide-heading">홈택스에서 내 세금 쉽게 보는 법</h2>
+<p>기부나 연금계좌 추가 납입을 고민할 때는 <strong>예상 결정세액</strong>을 보면 줄일 세금이 얼마나 남았는지 가늠할 수 있어요. 실제로 돌려받거나 더 낼 금액이 궁금하면 <strong>예상 환급·추가납부액</strong>을 보세요.</p>
+<p class="actions"><a href="#hometax-preview-guide">캡처로 따라가기</a><a href="https://www.hometax.go.kr/">홈택스 열기</a></p>
+</section>
+<section id="donation" class="card"><span class="tag">세액공제 · 답례품</span><h2>고향사랑기부금 세액공제</h2>
+<p>주민등록상 주소지 관할을 제외한 지자체에 본인 명의로 기부하면 세액공제와 답례품 혜택을 받을 수 있어요. <strong style="color:#b42318">공제할 세금이 충분할 때는</strong> <strong>10만 원 기부 시 국세와 지방소득세를 합쳐 최대 10만 원</strong>, <strong>20만 원 기부 시 최대 14만 4천 원</strong>의 절세 효과가 있어요. 답례품은 기부액의 30% 이내에서 별도로 제공될 수 있어요.</p>
+<div class="note"><h3>주의사항 · 10만 원 기부하면 나도 세금 돌려받을 수 있을까?</h3>
+<p>세액공제 혜택은 <strong>기부한 본인의 올해 세금</strong>으로 판단해요.</p>
+<h4 id="hometax-preview-guide">방법 1. 올해 연말정산 미리보기</h4><p><strong>2026년 12월 18일(금)까지 이용할 수 있어요.</strong> 12월 19일부터는 <a href="#hometax-last-year">방법 2. 작년 원천징수영수증</a>으로 지난 결정세액을 참고하세요. <a href="https://www.korea.kr/multi/visualNewsView.do?newsId=148974171">국세청 운영 일정 확인</a></p>
+<figure class="walk-shot"><div><img src="hometax/home.png" alt="홈택스 메인 화면 오른쪽 위 전체메뉴"><i style="--x:95%;--y:13%;--w:4%;--h:42%"></i></div><figcaption>홈택스 오른쪽 위에서 ‘전체메뉴’를 열어요.</figcaption></figure>
+<figure class="walk-shot"><div><img src="hometax/menu.png" alt="전체메뉴에서 장려금·연말정산·기부금과 근로자용 연말정산 미리보기 위치"><i style="--x:.4%;--y:51%;--w:14.4%;--h:6%"></i><i style="--x:18.4%;--y:88.7%;--w:13.5%;--h:3.4%"></i></div><figcaption>‘장려금·연말정산·기부금’에서 ‘(근로자용) 연말정산 미리보기’를 선택해요.</figcaption></figure>
+<h5 class="preview-step-title" id="hometax-preview-steps">미리보기 화면에서 이렇게 따라 하세요</h5>
+<ol class="preview-steps">
+<li><strong>‘전년도 지급명세서’에서 [불러오기]</strong><br>작년 자료를 먼저 가져와요. 가져온 숫자는 올해 급여와 지출에 맞춰 아래 단계에서 수정해요.</li>
+<li><strong>‘급여 및 기납부세액’에서 [수정하기]</strong><br>올해 받을 총급여와 월급에서 미리 낸 소득세를 확인해요. 총급여는 최근 급여명세서의 올해 과세 급여 누적액에 남은 달의 과세 급여와 상여를 더해 추정할 수 있어요.</li>
+<li><strong>‘신용카드 사용 현황’에서 [작성하기]</strong><br>불러온 카드 내역을 확인하고, 아직 반영되지 않은 올해 사용분은 예상액을 넣어요.</li>
+<li><strong>‘공제·감면 명세’에서 [작성하기]</strong><br>내가 공제받을 수 있는 월세나 올해 낸 연금계좌 납입액 등을 확인해 입력해요. <strong>앞으로 할 고향사랑기부금은 이 첫 계산에 넣지 않아요.</strong> 기부하기 전 줄일 수 있는 세금이 얼마나 남았는지 먼저 보려는 거예요. 이미 낸 기부금이 있다면 올해 실제 지출로 반영해요.</li>
+<li><strong>오른쪽 아래 [계산하기]</strong><br>‘(예상) 세액공제 결과’에서 <strong>결정세액</strong>을 확인해요. 그런 다음 예정 기부액을 추가해 다시 계산하면 세금이 얼마나 달라지는지 비교할 수 있어요.</li>
+</ol>
+<figure class="walk-shot" id="hometax-preview-result"><div><img src="hometax/preview-redacted.png" alt="개인 금액을 가린 홈택스 미리보기 화면. 기부금, 계산하기, 결정세액 위치 강조"><i style="--x:80.4%;--y:44.9%;--w:5.1%;--h:3.5%"></i><i style="--x:67.5%;--y:85.6%;--w:29%;--h:5%"></i><i style="--x:67.5%;--y:64.5%;--w:30%;--h:3.2%"></i></div><figcaption>첫 계산에는 예정 기부액을 넣지 않고, ‘계산하기’를 눌러 ‘결정세액’을 봐요. 개인 금액을 가린 실제 화면이에요.</figcaption></figure>
+<div class="walk-example">
+<table class="donation-compare"><caption>같은 10만 원 기부, 세 사람의 결과<small>가상 예시 · 단위 만 원</small></caption>
+<thead><tr><th scope="col">비교 항목</th><th scope="col"><span class="case-letter">A</span>전액 공제</th><th scope="col"><span class="case-letter">B</span>일부 공제</th><th scope="col"><span class="case-letter">C</span>공제 0원</th></tr></thead>
+<tbody>
+<tr><th scope="row">기부 전 결정세액<small>소득세</small></th><td>12</td><td>5</td><td>0</td></tr>
+<tr><th scope="row">기부 전 지방소득세</th><td>1.2</td><td>0.5</td><td>0</td></tr>
+<tr class="compare-result"><th scope="row">줄어드는 세금<small>두 세금 합계</small></th><td><strong>10</strong></td><td><strong>5.5</strong></td><td><strong>0</strong></td></tr>
+</tbody></table>
+<p>10만 원을 처음 기부한다고 가정했어요. 답례품은 별도예요.</p>
+</div>
+<h4>10만 원을 새로 기부하고, 올해 앞서 낸 고향사랑기부금이 없는 경우</h4>
+<div class="scenarios"><div><strong>소득세 0원</strong>다른 공제를 반영한 뒤 세금이 이미 0원이면 기부로 더 줄일 세금도 0원이에요.</div><div><strong>0원 초과~약 9만 1천 원 미만</strong>남은 세액만큼 일부 공제될 수 있어요. 소득세 5만 원과 지방소득세 5천 원이 남았다면 최대 약 5만 5천 원이에요.</div><div><strong>약 9만 1천 원 이상</strong>지방소득세도 충분하면 두 세금을 합해 최대 10만 원까지 줄어들 수 있어요.</div></div>
+<p>약 9만 1천 원은 홈택스에서 보는 <strong>소득세 기준</strong>이에요. 10만 원 기부에 대한 전체 공제 효과에는 지방소득세가 포함돼요. 기준에 가까우면 실제 기부액을 넣기 전과 넣은 뒤의 예상 세액을 비교해 보세요. 쓰지 못한 공제는 다음 해로 이월되지 않아요.</p>
+<h4 id="hometax-last-year">방법 2. 작년 원천징수영수증으로 참고하기</h4>
+<figure class="walk-shot"><div><img src="hometax/search.png" alt="원천징수영수증 검색어와 지급명세서(원천징수 내역)등 조회 메뉴 위치"><i style="--x:33%;--y:6.8%;--w:8%;--h:6%"></i><i style="--x:2.3%;--y:73.7%;--w:23.8%;--h:8%"></i></div><figcaption>‘원천징수영수증’을 검색하고 ‘지급명세서(원천징수 내역)등 조회’를 열어요.</figcaption></figure>
+<p>로그인한 뒤 작년 근로소득 지급명세서를 열고 <strong>Ⅲ. 세액명세 → 결정세액 → 소득세</strong>를 확인하세요.</p>
+<div class="walk-example"><p><strong>작년 영수증에서 볼 칸</strong> · 가상 예시</p><p class="receipt-key">Ⅲ. 세액명세<br><strong>결정세액 · 소득세 184,000원</strong></p><p>이 예시에서 지방소득세 결정세액은 18,400원이에요. 소득세를 610,000원 미리 냈다면 차감징수세액은 −426,000원이에요. 기부 전 비교에 쓸 숫자는 결정세액 칸이에요.</p></div>
+<p>작년 금액은 참고용이에요. 올해 이직·휴직·월세·부양가족 등 달라진 게 있거나 작년에 이미 고향사랑기부금 공제를 받았다면 올해 세액을 따로 확인하세요.</p></div>
+<p class="actions"><a href="https://www.hometax.go.kr/">홈택스에서 세액 확인</a><a href="https://ilovegohyang.go.kr/">고향사랑e음에서 기부</a><a href="https://www.law.go.kr/lsLinkProc.do?chrClsCd=010202&amp;joNo=005800000&amp;lsId=001584&amp;mode=2">공제 법령 보기</a><a href="https://www.mois.go.kr/frt/sub/a06/b06/hometownLovedonation/screen.do">행정안전부 제도 안내</a></p><label><input type="checkbox" data-key="donation"> 기부 전 세액 확인</label></section>
+<section id="december"><h2>올해 안에 챙길 절세 혜택</h2><div class="grid">
+<article class="card" id="pension"><span class="tag">추가 납입 전</span><h3>연금저축·IRP 남은 한도 확인</h3><p>일반 세액공제 대상 납입 한도는 연금저축 연 600만 원, 퇴직연금계좌와 합쳐 연 900만 원이에요.  중도인출·해지에는 제약이나 세금이 따를 수 있으니 단기 생활자금과 구분하세요.</p><ol><li><strong>가입한 금융사가 기억나지 않으면</strong> 통합연금포털에 로그인해 ‘내 연금조회’의 연금계약정보에서 연금저축·IRP 가입 금융사를 찾으세요. 이미 알고 있다면 금융사 앱으로 바로 가세요.</li>
+<li><strong>가입 금융사 앱에서</strong> ‘연금저축’ 또는 ‘IRP’의 납입내역을 열어 올해 본인이 넣은 금액과 연말 입금 마감 시각을 확인하세요. 여러 금융사에 있다면 공제 대상 본인 납입액을 합산하세요.</li>
+<li><strong>남은 공제 한도를 계산하세요.</strong> 예를 들어 올해 연금저축 500만 원과 IRP 100만 원을 넣었다면 합산 한도 900만 원 중 300만 원이 남아요. 그중 연금저축에 추가로 넣어 공제 가능한 금액은 최대 100만 원이에요.</li></ol><p><strong>공제율과 예시</strong> · 근로소득만 있다면 총급여 5,500만 원 이하 16.5%, 초과 13.2%예요(지방소득세 포함). 공제 대상 납입액 300만 원이면 세액이 충분할 때 각각 최대 49만 5천 원, 39만 6천 원의 절세 효과가 있어요.</p><p class="actions"><a href="https://www.fss.or.kr/fss/lifeplan/lifeplanIndex/index.do?menuNo=201101">가입한 연금계좌 찾기</a><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&amp;mi=2304">국세청 공제 안내</a></p><label><input type="checkbox" data-key="pension"> 납입액 확인</label></article>
+<article class="card" id="marriage"><span class="tag">2026년 혼인신고분</span><h3>혼인세액공제 확인</h3><p>현행 안내상 2024~2026년 혼인신고분에 신고한 해 기준 생애 1회, 1인 50만 원의 세액공제가 적용돼요. 부부가 각각 요건을 충족하고 세액이 충분하면 합산 최대 100만 원이에요. 기준은 예식일이 아닌 혼인신고일이에요. 근로자는 회사 연말정산에서, 프리랜서·개인사업자 등 종합소득세 신고 대상자는 다음 해 5월 신고에서 적용을 확인하세요. 공제는 부부 각자의 세금에서 적용돼요. 한 사람에게 줄일 세금이 없으면 그 사람은 공제 효과가 없고, 배우자에게 그 몫이 넘어가지 않아요. 필요하면 혼인관계증명서를 발급받으세요.</p><p class="actions"><a href="https://efamily.scourt.go.kr/">혼인관계증명서 발급</a><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&amp;mi=2304">국세청 공제 안내</a></p><label><input type="checkbox" data-key="marriage"> 신고일과 세액 확인</label></article>
+
+</div></section>
+<section id="proof"><h2>이미 쓴 돈은 증빙부터</h2><div class="grid">
+<article class="card" id="rent"><span class="tag">월세 거주자</span><h3>월세 계약서·이체 내역 챙기기</h3><p>총급여 8,000만 원 이하(종합소득금액 7,000만 원 이하) 근로자라면 무주택 세대, 주택 규모 또는 기준시가, 주소 일치 등 요건을 확인하세요. 공제 대상 연간 월세는 최대 1,000만 원이며 공제율은 소득 요건에 따라 15% 또는 17%예요. 예를 들어 요건을 충족하고 월세 60만 원을 12개월 냈다면 17% 적용 시 국세 기준 최대 122만 4천 원이에요. 등본, 계약서 사본, 월세 이체 내역을 모아두면 정산할 때 편해요. 세액공제 요건을 충족하지 못했다면 홈택스에서 ‘주택임차료 현금영수증 발급 신청’을 검색하세요. 같은 월세에는 두 공제를 중복 적용할 수 없어요.</p><p class="actions"><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=239025&amp;mi=6596">월세 요건 확인</a><a href="https://www.hometax.go.kr/">홈택스에서 현금영수증 신청</a></p><label><input type="checkbox" data-key="rent"> 월세 증빙 확보</label></article>
+<article class="card" id="glasses"><span class="tag">이미 구입했다면</span><h3>시력교정용 안경·렌즈 영수증</h3><p>시력교정용 안경과 콘택트렌즈 구입비는 1명당 연 50만 원까지 의료비에 포함될 수 있어요. 안경·렌즈만 따로 3%를 따지는 게 아니라 공제 대상 의료비를 합산해 총급여 3% 기준을 적용해요. 예를 들어 총급여 4,000만 원이고 시력교정용 안경값을 포함한 일반 의료비가 140만 원이라면, 다른 요건을 충족할 때 초과분 20만 원의 15%인 3만 원이 국세 기준 공제액이에요.</p><p class="actions"><a href="https://www.hometax.go.kr/">홈택스에서 간소화 확인</a><a href="https://www.law.go.kr/LSW/lsLawLinkInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1001059439">의료비 공제 법령</a></p><label><input type="checkbox" data-key="glasses"> 영수증 확인</label></article>
+<article class="card spending-guide" id="card-receipts"><span class="tag">신용카드 등 사용액 소득공제</span><h3>카드 사용액 25%와 현금영수증 확인</h3>
+<div class="grid">
+<div><h4>내 카드 사용액이 25%를 넘었을까?</h4>
+<p>올해 공제 대상인 신용카드·체크카드·현금영수증 등의 합계가 <strong>총급여의 25%</strong>를 넘어야 공제를 계산해요.</p>
+<table class="rate-table"><caption>사용 유형별 소득공제율</caption><thead><tr><th scope="col">사용 유형</th><th scope="col">공제율</th></tr></thead><tbody>
+<tr><th scope="row">일반 신용카드</th><td>15%</td></tr>
+<tr><th scope="row">일반 체크카드·현금영수증</th><td>30%</td></tr>
+<tr><th scope="row">전통시장·대중교통</th><td>40%</td></tr>
+<tr><th scope="row">등록 문화·체육비<small>총급여 7,000만 원 이하</small></th><td>30%</td></tr>
+</tbody></table>
+<details><summary>내 카드 소득공제 한도는 얼마예요?</summary>
+<p>2026년 귀속 기본 한도는 해당 자녀가 없을 때 총급여 7,000만 원 이하면 300만 원, 초과면 250만 원이에요. 요건을 충족하는 자녀 등이 1명 또는 2명 이상이면 각각 350만 원·400만 원 또는 275만 원·300만 원으로 올라가요.</p>
+<p>전통시장·대중교통과 요건에 맞는 문화·체육비에는 추가 한도가 있어요. 총급여 7,000만 원 이하는 최대 300만 원, 초과는 최대 200만 원이에요. 예를 들어 기본 한도가 300만 원인 화면에 한도액이 600만 원으로 표시되면, 기본 한도와 해당 지출에만 적용되는 추가 한도를 합친 숫자로 보면 돼요.</p>
+<p class="actions"><a href="https://www.law.go.kr/lsLinkCommonInfo.do?chrClsCd=010202&amp;lsJoLnkSeq=1033186513">카드 공제 한도 법령</a></p></details>
+<p><strong>지금 할 일</strong> · 홈택스에서 올해 공제 대상 결제액을 보고, 내 총급여의 25%와 비교하세요. 총급여가 4,000만 원이라면 기준은 1,000만 원이에요.</p>
+<p><strong>이미 기준을 넘겼고 공제 한도가 남았다면</strong> 앞으로 꼭 쓸 돈을 어떻게 결제할지 비교해 보세요. 일반 지출은 신용카드 15%, 체크카드나 현금영수증 30%가 소득공제 계산에 쓰여요. 카드 할인이나 적립이 크면 신용카드가 더 유리할 수도 있어요.</p>
+<details><summary>10만 원을 더 쓸 때 차이가 얼마나 날까요?</summary><p>일반 신용카드 공제 대상 사용액으로 25% 기준을 이미 채웠다면, 추가 일반 지출 10만 원의 소득공제액은 신용카드 1만 5천 원, 체크카드·현금영수증 3만 원이에요. 한계세율 15%이고 공제 한도가 남아 있다면 국세 차이는 약 2,250원이에요.</p></details>
+<p class="actions"><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7794&amp;mi=2458">국세청 카드 공제 기준</a></p></div>
+<div><h4>현금영수증에 내 번호가 등록돼 있을까?</h4>
+<p>휴대전화 번호를 바꿨거나 발급받은 내역이 안 보인다면, 먼저 홈택스에서 등록 번호를 확인하세요.</p>
+<ol><li>홈택스 로그인 후 <strong>계산서·영수증·카드</strong>를 열어요.</li><li><strong>현금영수증(근로자·소비자) → 소비자 발급수단·전용카드</strong>를 선택해요.</li><li><strong>현금영수증 발급용 휴대전화번호/카드관리</strong>에서 번호를 등록하거나 변경해요. 그런 다음 ‘현금영수증 사용내역 조회’에서 발급내역을 확인해요.</li></ol>
+<p><strong>카카오톡으로 결제했다면</strong> · 카카오톡 <strong>더보기 → 설정 → 개인/보안 → 내 결제 → 현금영수증 발급 정보</strong>에서 등록한 번호를 확인해 보세요. 카카오페이 머니는 카카오페이 설정의 현금영수증 발행 정보도 확인할 수 있어요.</p>
+<p class="actions"><a href="https://www.hometax.go.kr/">홈택스 열기</a><a href="https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1529">국세청 번호 등록 안내</a><a href="https://www.youtube.com/watch?v=jh08HOQg1n0">카카오페이 발급 안내</a></p></div>
+</div><label><input type="checkbox" data-key="receipt"> 카드 사용액과 현금영수증 번호 확인</label></article>
+<article class="card" id="fitness"><span class="tag">문화비 소득공제</span><h3>헬스장·수영장 이용료 확인</h3><p>총급여 7,000만 원 이하 근로자가 문화비 소득공제 등록 시설에서 결제한 공제 대상 시설 이용료에 30% 공제율이 적용돼요. 카드 등 공제 대상 사용액이 총급여의 25%를 초과해야 하고, 공제 한도도 적용돼요.</p><p>순수 시설 이용료와 PT·강습 등 교육비가 함께 결제됐다면 영수증을 확인하세요.</p><p class="actions"><a href="https://www.culture.go.kr/deduction/">문화비 소득공제 등록 시설 찾기</a><a href="https://www.mcst.go.kr/site/s_notice/press/pressView.jsp?pSeq=21547">문체부 이용료 기준 보기</a></p><label><input type="checkbox" data-key="fitness"> 이용 시설과 결제 내역 확인</label></article>
+</div></section>
+<section id="stocks" class="card"><span class="tag">해외주식 투자자 · 연말 추가 확인</span><h2>미국 주식을 팔았다면 올해 손익 확인</h2>
+<p>한국에서 일반적인 해외 상장주식 양도소득세를 계산할 때는 <strong>올해 매도로 확정된 원화 기준 이익과 손실</strong>을 합산해요. 아직 보유 중인 종목의 평가손익은 이 계산에서 제외돼요.</p>
+<div class="walk-example"><p><strong>가상 예시 · 올해 순이익 350만 원</strong></p><p>350만 원 − 연간 기본공제 250만 원 = 과세표준 100만 원</p><p>100만 원 × 22%(지방소득세 포함) = <strong>예상 세금 22만 원</strong></p></div>
+<ul>
+<li>증권사 앱에서 <strong>‘해외주식 양도소득세’ 또는 ‘양도소득금액 계산자료’</strong>를 찾아 올해 손익을 확인하세요. 증권사가 여러 곳이면 자료를 함께 보세요.</li>
+<li>연 250만 원 기본공제는 본인 기준으로 한 번 적용해요. 양도세 과세대상 국내주식이 있다면 해외주식과 합산하며, 쓰지 않은 기본공제는 다음 해로 넘길 수 없어요.</li>
+<li>연말에 매도할 계획이 있다면 증권사 공지에서 <strong>거래 결제일</strong>과 어느 해 손익으로 잡히는지 확인하세요.</li>
+<li>2026년 매도분은 회사 연말정산과 별도로 <strong>2027년 5월 양도소득세 확정신고</strong> 대상인지 확인하세요.</li>
+</ul>
+<p class="actions"><a href="https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1350890">국세청 해외주식 신고 안내</a><a href="https://www.hometax.go.kr/">홈택스 양도소득세 신고</a></p></section>
+<section class="card" aria-labelledby="guide-note"><h2 id="guide-note">공식 사이트 모아보기</h2>
+<p>신청이나 신고를 하거나 최신 기준을 확인할 때, 필요한 공식 사이트를 바로 열 수 있어요.</p>
+<ul>
+<li>연말정산·종합소득세·영수증 확인 <a href="https://www.hometax.go.kr/">국세청 홈택스</a> · <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&amp;mi=2304">국세청 공제 안내</a></li>
+<li>연금계좌 조회 <a href="https://www.fss.or.kr/fss/lifeplan/lifeplanIndex/index.do?menuNo=201101">금융감독원 통합연금포털</a> · 올해 납입액과 마감 시각은 가입 금융사에서 확인</li>
+<li>고향사랑기부 <a href="https://ilovegohyang.go.kr/">고향사랑e음</a> · <a href="https://www.mois.go.kr/frt/sub/a06/b06/hometownLovedonation/screen.do">행정안전부 제도 안내</a></li>
+<li>혼인관계증명서 <a href="https://efamily.scourt.go.kr/">대법원 전자가족관계등록시스템</a></li>
+<li>해외주식 양도소득세 <a href="https://www.nts.go.kr/nts/na/ntt/selectNttInfo.do?nttSn=1350890">국세청 신고 안내</a></li>
+<li>헬스장·수영장 등록 확인 <a href="https://www.culture.go.kr/deduction/">문화비 소득공제 누리집</a></li>
+</ul></section>
+<section class="card intro" aria-labelledby="follow-sophie"><h2 id="follow-sophie">🐰 소피와 다음 돈 이야기에서 만나요</h2>
+<p>돈을 모으고, 투자하고, 집을 사기까지. 제가 직접 겪으며 배운 것과 꼭 알아야 하는 돈 이야기를 쉽게 풀어드려요.</p>
+<p>이 자료가 도움 됐다면 인스타그램에서 팔로우하고 다음 이야기도 함께해요. 어차피 릴스에서 또 마주칠지도 모르니까, 그때까지 팔로우 취소는 잠깐만 참아주세요 😆</p>
+<p class="actions"><a href="https://www.instagram.com/sophie_sobi/">인스타그램 @sophie_sobi 팔로우하기</a></p>
+</section></main>
+<footer><p>체크 상태는 이 브라우저에 저장돼요. 홈택스 업무는 로그인 후 카드에 적힌 메뉴명을 검색하세요.</p></footer>
+<script>
+for (const box of document.querySelectorAll('[data-key]')) {
+  const key = 'sophie-yearend-2026:' + box.dataset.key;
+  try { box.checked = localStorage.getItem(key) === 'true'; } catch {}
+  box.addEventListener('change', () => {
+    try { localStorage.setItem(key, String(box.checked)); } catch {}
+  });
+}
+</script></body></html>
